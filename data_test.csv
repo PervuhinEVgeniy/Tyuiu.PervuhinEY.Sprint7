@@ -1,0 +1,5 @@
+Manufacturer,CpuType,ClockFrequency,RamGb,HddGb,ReleaseDate,SellerName,SellerAddress,SellerPhone,SellerNote
+Intel,Core i5,3.2,16,512,2021-05-10,DNS,Москва; ул. Ленина; 1,+7-999-111-22-33,гарантия 2 года
+AMD,Ryzen 7,3.8,32,1024,2022-09-15,Ситилинк,СПб; Невский пр.; 10,+7-999-444-55-66,
+ASUS,AMD Ryzen 7,4,64,2048,2022-09-15,DNS,СПб; Невский пр.; 10,+7-999-444-55-66,
+ACER,AMD Ryzen 3,2.3,12,256,2022-09-15,DNS,СПб; Невский пр.; 10,+7-999-444-55-66,
